@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+data/           <-- Don't upload the dataset
+raw_images/     <-- Don't upload raw photos
+*.pth           <-- Don't upload the trained model
+venv/
